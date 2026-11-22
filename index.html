@@ -149,7 +149,7 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
     </div>
   </section>
 </main>
-<footer>© <span id="year"></span> Global Career Hub · Verify vacancies with employers before applying.<div class="actions" style="justify-content:center"><a href="disclaimer.html" style="color:#dce8f6">Disclaimer & Safety</a><a href="privacy-policy.html" style="color:#dce8f6">Privacy Policy</a><a href="#visitor-feedback" style="color:#dce8f6">Share Feedback</a></div></footer>
+<footer>© <span id="year"></span> Global Career Hub · Verify vacancies with employers before applying.<div class="actions" style="justify-content:center"><a href="disclaimer.html" style="color:#dce8f6">Disclaimer & Safety</a><a href="privacy-policy.html" style="color:#dce8f6">Privacy Policy</a><button type="button" id="privacySettings" class="secondary">Privacy settings</button><a href="#visitor-feedback" style="color:#dce8f6">Share Feedback</a></div></footer>
 <button class="btn feedback-float" id="feedbackFloat" type="button">💬 Share Feedback</button>
 <div class="privacy-banner hidden" id="privacyBanner" role="dialog" aria-label="Privacy and analytics choice"><p><b>Your privacy matters.</b> This site uses Google Analytics to understand visits. Analytics storage starts off and is enabled only if you choose Accept. Read our <a href="privacy-policy.html">Privacy Policy</a>.</p><div class="actions"><button type="button" id="acceptAnalytics">Accept analytics</button><button type="button" class="secondary" id="rejectAnalytics">Reject analytics</button></div></div>
 <script type="module">
@@ -169,6 +169,7 @@ if (privacyChoice === "accepted") gtag("consent","update",{analytics_storage:"gr
 else if (!privacyChoice) $("privacyBanner").classList.remove("hidden");
 $("acceptAnalytics").addEventListener("click",()=>{localStorage.setItem("gch_analytics_choice","accepted");gtag("consent","update",{analytics_storage:"granted"});$("privacyBanner").classList.add("hidden");});
 $("rejectAnalytics").addEventListener("click",()=>{localStorage.setItem("gch_analytics_choice","rejected");gtag("consent","update",{analytics_storage:"denied"});$("privacyBanner").classList.add("hidden");});
+$("privacySettings").addEventListener("click",()=>{$("privacyBanner").classList.remove("hidden");});
 $("feedbackFloat").addEventListener("click",()=>{$("visitor-feedback").scrollIntoView({behavior:"smooth",block:"start"});});
 
 // Mobile-friendly section navigation: make each section link scroll reliably on tap.
