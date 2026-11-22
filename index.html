@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ND44WYND97"></script>
+  <!-- Google Analytics starts with analytics storage denied until the visitor chooses. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'granted',security_storage:'granted'});
     gtag('js', new Date());
     gtag('config', 'G-ND44WYND97');
   </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ND44WYND97"></script>
 
   <meta name="google-site-verification" content="lRZiRnOPqX_tU0_jtx-o3Ejh3Q3n_XdywRY50Jtd7ko" />
 <meta charset="utf-8">
@@ -30,6 +31,8 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
 .job-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.job{margin:0}.job p{margin:7px 0;color:#43536a;white-space:pre-wrap}.job-meta span{background:var(--pale);padding:5px 8px;border-radius:7px;font-size:12px;color:#24466d}.muted{color:var(--muted);font-size:13px}.notice{background:#fff8e8;border:1px solid #f1d79c;padding:12px;border-radius:10px;color:#6c4b0b;font-size:13px}
 .field{margin:10px 0}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:5px}.field textarea{min-height:90px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hidden{display:none!important}.status{font-size:13px;margin:8px 0;color:var(--green)}footer{text-align:center;padding:22px 14px;background:#10264b;color:#dce8f6;font-size:13px}
 .section-nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0}.section-nav a{background:#eaf1f8;color:var(--navy);padding:8px 11px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:700}.section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.section-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:0 5px 18px #10264b0a;scroll-margin-top:12px}.section-card h3{color:var(--navy)}.section-card .job-grid{grid-template-columns:1fr}.section-card .job{padding:12px}.section-card .section-empty{font-size:13px;color:var(--muted);padding:10px;background:#f5f8fc;border-radius:8px}.latest-note{font-size:13px;color:var(--muted);margin:-5px 0 12px}@media(max-width:650px){.job-grid{grid-template-columns:1fr}.section-grid{grid-template-columns:1fr}.controls,.two{grid-template-columns:1fr}.wrap{width:min(100% - 22px,1050px)}header{padding-top:20px}}
+
+.feedback-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;margin:18px 0;box-shadow:0 5px 18px #10264b0a}.feedback-card textarea{width:100%;min-height:120px;padding:12px;border:1px solid #cbd6e2;border-radius:9px;font:inherit}.feedback-card input,.feedback-card select{width:100%;padding:12px;border:1px solid #cbd6e2;border-radius:9px;font:inherit}.feedback-float{position:fixed;right:14px;bottom:16px;z-index:40;box-shadow:0 5px 18px #10264b44}.privacy-banner{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:auto;background:#fff;border:1px solid #cbd6e2;border-radius:14px;padding:14px;box-shadow:0 8px 30px #10264b33}.privacy-banner p{margin:0 0 8px;font-size:13px}.privacy-banner .actions{margin-top:8px}.privacy-banner a{color:var(--blue);font-weight:700}.honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 </style>
 </head>
 <body>
@@ -81,6 +84,22 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
     <p class="muted">Get the latest job updates and career opportunities directly in our WhatsApp group.</p>
     <a class="btn" href="https://chat.whatsapp.com/JP9jQGz0pOf5qBqeBORRqt?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">💬 Join WhatsApp Group</a>
   </section>
+  <section class="feedback-card" id="visitor-feedback">
+    <h2>💬 Share Your Opinion</h2>
+    <p class="muted">Tell us which jobs, countries, exam updates or website features you want. Your suggestions help us improve Global Career Hub. This is a feedback inbox, not instant live chat.</p>
+    <form id="feedbackForm">
+      <div class="two">
+        <div class="field"><label for="feedbackTopic">What is your feedback about?</label><select id="feedbackTopic" required><option>General feedback</option><option>Jobs and vacancies</option><option>Government exams</option><option>Country or category request</option><option>Website problem</option><option>New feature suggestion</option></select></div>
+        <div class="field"><label for="feedbackName">Name (optional)</label><input id="feedbackName" maxlength="80" placeholder="Your name"></div>
+      </div>
+      <div class="field"><label for="feedbackEmail">Email (optional, only if you want a reply)</label><input id="feedbackEmail" type="email" maxlength="254" placeholder="you@example.com"></div>
+      <div class="field"><label for="feedbackMessage">Your opinion or suggestion *</label><textarea id="feedbackMessage" required minlength="10" maxlength="2000" placeholder="Tell us what you need or what we should improve (10–2000 characters)."></textarea></div>
+      <div class="honeypot" aria-hidden="true"><label for="feedbackWebsite">Leave this field empty</label><input id="feedbackWebsite" tabindex="-1" autocomplete="off"></div>
+      <div class="field"><label><input id="feedbackConsent" type="checkbox" required style="width:auto"> I agree that my submitted feedback and any optional contact details may be stored so the site team can review it. <a href="privacy-policy.html">Privacy Policy</a>.</label></div>
+      <button type="submit" id="feedbackSubmit">Send feedback</button>
+      <p class="status" id="feedbackStatus" aria-live="polite"></p>
+    </form>
+  </section>
   <section class="panel">
     <h2>About Global Career Hub</h2>
     <p class="muted">Global Career Hub shares job information and links applicants to employer application pages. We are not a recruitment agency. We do not guarantee jobs, interviews or visas, and we never ask applicants to pay us for a job.</p>
@@ -126,10 +145,13 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
         <button id="aiBtn" class="secondary">Generate job draft</button><p id="aiMsg" class="status" aria-live="polite"></p>
       </div>
       <h3>Your job listings</h3><div id="adminJobs"></div>
+      <div class="panel" style="margin-top:18px"><h3>Visitor feedback inbox</h3><p class="muted">Only the authorized admin can read messages. Latest 50 submissions.</p><button type="button" class="secondary" id="refreshFeedback">Refresh feedback</button><p class="status" id="feedbackAdminMsg" aria-live="polite"></p><div id="adminFeedback"></div></div>
     </div>
   </section>
 </main>
-<footer>© <span id="year"></span> Global Career Hub · Verify vacancies with employers before applying.</footer>
+<footer>© <span id="year"></span> Global Career Hub · Verify vacancies with employers before applying.<div class="actions" style="justify-content:center"><a href="disclaimer.html" style="color:#dce8f6">Disclaimer & Safety</a><a href="privacy-policy.html" style="color:#dce8f6">Privacy Policy</a><a href="#visitor-feedback" style="color:#dce8f6">Share Feedback</a></div></footer>
+<button class="btn feedback-float" id="feedbackFloat" type="button">💬 Share Feedback</button>
+<div class="privacy-banner hidden" id="privacyBanner" role="dialog" aria-label="Privacy and analytics choice"><p><b>Your privacy matters.</b> This site uses Google Analytics to understand visits. Analytics storage starts off and is enabled only if you choose Accept. Read our <a href="privacy-policy.html">Privacy Policy</a>.</p><div class="actions"><button type="button" id="acceptAnalytics">Accept analytics</button><button type="button" class="secondary" id="rejectAnalytics">Reject analytics</button></div></div>
 <script type="module">
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 window.supabase = { createClient };
@@ -142,6 +164,12 @@ const $ = id => document.getElementById(id);
 let db = null, currentUser = null, adminJobs = [], editingId = null;
 if (window.supabase && CONFIG_READY) db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 $("year").textContent = new Date().getFullYear();
+const privacyChoice = localStorage.getItem("gch_analytics_choice");
+if (privacyChoice === "accepted") gtag("consent","update",{analytics_storage:"granted"});
+else if (!privacyChoice) $("privacyBanner").classList.remove("hidden");
+$("acceptAnalytics").addEventListener("click",()=>{localStorage.setItem("gch_analytics_choice","accepted");gtag("consent","update",{analytics_storage:"granted"});$("privacyBanner").classList.add("hidden");});
+$("rejectAnalytics").addEventListener("click",()=>{localStorage.setItem("gch_analytics_choice","rejected");gtag("consent","update",{analytics_storage:"denied"});$("privacyBanner").classList.add("hidden");});
+$("feedbackFloat").addEventListener("click",()=>{$("visitor-feedback").scrollIntoView({behavior:"smooth",block:"start"});});
 
 // Mobile-friendly section navigation: make each section link scroll reliably on tap.
 document.querySelectorAll('.section-nav a[href^="#"]').forEach(link => {
@@ -227,13 +255,25 @@ async function loadPublic(){
 }
 ["searchBtn","q","country","category","experience"].forEach(id=>$(id).addEventListener(id==="searchBtn"?"click":"input",renderPublic));
 $("resetBtn").addEventListener("click",()=>{$("q").value="";$("country").value="";$("category").value="";$("experience").value="";renderPublic();});
+$("feedbackForm").addEventListener("submit",async e=>{
+  e.preventDefault();const status=$("feedbackStatus"),button=$("feedbackSubmit");
+  if($("feedbackWebsite").value.trim()){status.textContent="Thanks. Your feedback was received.";return;}
+  if(!db){status.textContent="Feedback service is temporarily unavailable. Please try again later.";return;}
+  const message=$("feedbackMessage").value.trim();if(message.length<10){status.textContent="Please enter at least 10 characters.";return;}
+  const payload={topic:$("feedbackTopic").value,name:$("feedbackName").value.trim()||null,email:$("feedbackEmail").value.trim()||null,message};
+  button.disabled=true;status.textContent="Sending your feedback…";
+  const {error}=await db.from("visitor_feedback").insert(payload);button.disabled=false;
+  if(error){status.textContent="Could not send feedback right now. Please try again later.";return;}
+  $("feedbackForm").reset();status.textContent="Thank you! Your feedback has been sent to the Global Career Hub team.";
+});
+
 function msg(id,text){$(id).textContent=text;}
 async function checkAdmin(){
  const {data:{session}}=await db.auth.getSession();currentUser=session?.user||null;
  if(!currentUser){$("loginBox").classList.remove("hidden");$("dashboard").classList.add("hidden");return;}
  const {data:roleRow,error}=await db.from("user_roles").select("role").eq("user_id",currentUser.id).maybeSingle();
  if(error||roleRow?.role!=="admin"){await db.auth.signOut();currentUser=null;msg("loginMsg","Is account ko admin permission nahi hai.");return;}
- $("loginBox").classList.add("hidden");$("dashboard").classList.remove("hidden");await loadAdminJobs();
+ $("loginBox").classList.add("hidden");$("dashboard").classList.remove("hidden");await loadAdminJobs();await loadAdminFeedback();
 }
 $("loginBtn").addEventListener("click",async()=>{
  if(!db){msg("loginMsg","Pehle Supabase publishable/anon key add karni hogi.");return;}
@@ -241,6 +281,15 @@ $("loginBtn").addEventListener("click",async()=>{
  if(error){msg("loginMsg",error.message);return;}await checkAdmin();
 });
 $("logoutBtn").addEventListener("click",async()=>{await db.auth.signOut();$("dashboard").classList.add("hidden");$("loginBox").classList.remove("hidden");});
+async function loadAdminFeedback(){
+ const target=$("adminFeedback"),status=$("feedbackAdminMsg");if(!target)return;
+ status.textContent="Loading feedback…";
+ const {data,error}=await db.from("visitor_feedback").select("id,created_at,name,email,topic,message").order("created_at",{ascending:false}).limit(50);
+ if(error){status.textContent="Feedback inbox could not load: "+error.message;return;}
+ status.textContent=data.length+" feedback message(s).";
+ target.innerHTML=data.length?data.map(x=>'<article class="job"><b>'+safe(x.topic)+'</b><p>'+safe(x.message)+'</p><p class="muted">From: '+safe(x.name||"Anonymous")+(x.email?' · Email: '+safe(x.email):'')+' · '+safe(new Date(x.created_at).toLocaleString())+'</p></article>').join(""):'<p class="muted">No feedback received yet.</p>';
+}
+$("refreshFeedback")?.addEventListener("click",loadAdminFeedback);
 async function loadAdminJobs(){
  const {data,error}=await db.from("jobs").select("*").order("created_at",{ascending:false});
  if(error){msg("adminMsg",error.message);return;}adminJobs=data||[];
