@@ -50,14 +50,6 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
     </div>
     <div class="actions"><button id="searchBtn">Search jobs</button><button class="secondary" id="resetBtn">Reset filters</button></div>
   </section>
-  <section>
-    <h2 id="jobsHeading">Latest Jobs</h2>
-    <p class="latest-note">Newest published opportunities from all supported regions.</p>
-    <p class="muted" id="count">Loading jobs…</p>
-    <div id="jobs" class="job-grid"></div>
-    <p id="empty" class="notice hidden">Abhi koi published job available nahi hai. Admin dashboard se verified vacancy publish karne par yahan dikhegi.</p>
-    <p id="loadError" class="notice hidden"></p>
-  </section>
   <section aria-label="Browse jobs by region">
     <h2>Explore Jobs by Section</h2>
     <div class="section-grid">
@@ -66,6 +58,14 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
       <section class="section-card" id="gulf-jobs"><h3>🇦🇪 🇸🇦 🇶🇦 🇰🇼 🇴🇲 🇧🇭 Gulf Jobs</h3><p class="muted">🇦🇪 UAE · 🇸🇦 Saudi Arabia · 🇶🇦 Qatar · 🇰🇼 Kuwait · 🇴🇲 Oman · 🇧🇭 Bahrain</p><div id="gulfJobs" class="job-grid"></div></section>
       <section class="section-card" id="europe-jobs"><h3><img src="https://flagcdn.com/w40/eu.png" width="22" height="15" alt="European Union flag" loading="lazy"> Europe Jobs</h3><p class="muted">Vacancies across European countries</p><div id="europeJobs" class="job-grid"></div></section>
     </div>
+  </section>
+  <section>
+    <h2 id="jobsHeading">Latest Jobs</h2>
+    <p class="latest-note">Newest published opportunities from all supported regions.</p>
+    <p class="muted" id="count">Loading jobs…</p>
+    <div id="jobs" class="job-grid"></div>
+    <p id="empty" class="notice hidden">Abhi koi published job available nahi hai. Admin dashboard se verified vacancy publish karne par yahan dikhegi.</p>
+    <p id="loadError" class="notice hidden"></p>
   </section>
   <section class="panel">
     <h2>Career tools</h2>
