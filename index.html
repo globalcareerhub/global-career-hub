@@ -120,6 +120,32 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
  .gch-banner h1{max-width:88%}
  .gch-banner p{max-width:88%}
 }
+</style><style id="gch-hero-overlap-fix">
+/* Keep the hero portrait above the search overlay and reserve its right-hand space. */
+.gch-hero-person{z-index:4!important;right:8%!important;max-width:34%!important;height:100%!important;object-fit:contain!important;object-position:center bottom!important;mix-blend-mode:normal!important;opacity:1!important;filter:none!important}
+.gch-hero-quote{z-index:5!important}
+.gch-banner-content{position:relative;z-index:2!important}
+@media(max-width:900px){
+ .gch-hero-person{right:2%!important;height:100%!important;max-width:39%!important}
+ .gch-banner-content{width:calc(100% - 32px)!important}
+ .gch-banner h1{max-width:72%!important}
+ .gch-banner p{max-width:70%!important}
+ .gch-searchbar{width:64%!important;max-width:64%!important}
+ .gch-trending{max-width:65%!important}
+ .gch-hero-quote{right:1%!important;top:12px!important}
+}
+@media(max-width:520px){
+ .gch-hero-person{right:0!important;height:88%!important;max-width:43%!important}
+ .gch-banner h1{max-width:76%!important}
+ .gch-banner p{max-width:72%!important}
+ .gch-searchbar{width:61%!important;max-width:61%!important;height:54px!important}
+ .gch-searchbar>span{padding:0 7px!important}
+ .gch-searchbar input{font-size:11px!important}
+ .gch-searchbar button{font-size:11px!important;padding:0 8px!important}
+ .gch-trending{max-width:67%!important;gap:5px!important}
+ .gch-trending a{padding:6px 8px!important;font-size:10px!important}
+ .gch-hero-quote{right:1%!important;top:10px!important;font-size:14px!important}
+}
 </style></head>
 <body>
 
