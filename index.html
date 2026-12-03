@@ -158,6 +158,12 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
  .gch-hero-quote{right:1%!important;top:8px!important;font-size:12px!important}
  .gch-hero-quote span{width:46px!important}
 }
+</style><style id="gch-final-section-grid">
+/* Desktop: four equal cards in one row; tablet: two; phone: one. */
+.gch-dashboard-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;align-items:stretch!important}
+.gch-dashboard-grid>.gch-list-panel,.gch-dashboard-grid>.gch-career-tools{grid-column:auto!important;grid-row:auto!important;min-width:0!important;width:auto!important}
+@media(max-width:1100px){.gch-dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:600px){.gch-dashboard-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}}
 </style></head>
 <body>
 
