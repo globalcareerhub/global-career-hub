@@ -52,6 +52,54 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
 .gch-benefits{display:grid;grid-template-columns:1fr 1fr 1.2fr 2fr;align-items:center;gap:12px;margin:20px 0 26px;padding:13px 0}.gch-benefits>div{display:flex;gap:12px;align-items:center;border-right:1px solid #9eb3d6;padding:6px 12px}.gch-benefits>div>b{font-size:30px}.gch-benefits strong,.gch-benefits small{display:block;color:#09245d}.gch-benefits strong{font-size:18px}.gch-benefits small{font-size:12px}.gch-benefits>a{display:flex;gap:12px;align-items:center;justify-content:space-around;background:#071f60;color:#fff;border-radius:13px;padding:12px;text-decoration:none}.gch-benefits>a span:first-child{font-size:30px}.gch-benefits>a strong,.gch-benefits>a small{display:block;color:#fff}.gch-benefits>a strong{font-size:20px}.gch-benefits>a small{font-size:12px}.gch-benefits>a>b{font-size:25px}.gch-hidden-sections{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
 @media(max-width:1150px){.gch-logo-lockup{min-width:210px}.gch-logo-lockup b{font-size:23px}.gch-main-nav a{padding:10px 6px;font-size:12px}.gch-dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gch-career-tools{grid-column:span 2}}
 @media(max-width:700px){.gch-wide{width:calc(100% - 24px)}.gch-mini-top{font-size:10px}.gch-mini-top .gch-wide{height:35px}.gch-mini-top .gch-wide span:last-child{display:none}.gch-header-row{min-height:72px;gap:8px;flex-wrap:wrap;padding:8px 0}.gch-logo-lockup{min-width:0;flex:1}.gch-globe{font-size:36px}.gch-logo-lockup b{font-size:19px}.gch-logo-lockup small{font-size:10px;text-align:left}.gch-main-nav{order:3;width:100%;overflow-x:auto}.gch-main-nav a{font-size:11px;padding:8px}.gch-post-job{font-size:11px;padding:10px}.gch-banner{min-height:310px;background-position:62% center}.gch-banner-content{padding:30px 0 17px}.gch-banner h1{font-size:35px}.gch-banner p{font-size:15px}.gch-searchbar{height:54px}.gch-searchbar>span{font-size:24px;padding:0 9px}.gch-searchbar input{font-size:12px;padding:10px 2px}.gch-searchbar button{font-size:12px;padding:0 12px}.gch-trending{gap:6px}.gch-trending b{font-size:11px}.gch-trending a{font-size:10px;padding:7px 10px}.gch-content{padding-top:12px}.gch-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}.gch-shortcuts a{min-height:72px;padding:8px;grid-template-columns:40px 1fr 14px}.gch-shortcuts a>span{font-size:23px}.gch-shortcuts a>b{font-size:12px}.gch-shortcuts a>small{font-size:10px}.gch-dashboard-grid{grid-template-columns:1fr;gap:10px}.gch-career-tools{grid-column:auto}.gch-list-panel h2,.gch-career-tools h2{font-size:16px}.gch-benefits{grid-template-columns:1fr 1fr;gap:6px}.gch-benefits>div{padding:7px;border:0}.gch-benefits>div>b{font-size:23px}.gch-benefits strong{font-size:14px}.gch-benefits small{font-size:10px}.gch-benefits>a{grid-column:1/3}.gch-benefits>a strong{font-size:16px}}
+</style><style id="gch-mobile-layout-fix">
+/* Tablet and phone: keep each regional vacancy panel readable */
+@media (max-width: 900px) {
+ .gch-wide{width:calc(100% - 32px)}
+ .gch-header-row{display:flex;flex-wrap:wrap;gap:10px;padding:10px 0}
+ .gch-logo-lockup{min-width:0;flex:1 1 250px}
+ .gch-main-nav{order:3;flex:1 0 100%;width:100%;overflow-x:auto;justify-content:flex-start;white-space:nowrap;padding-bottom:4px}
+ .gch-main-nav a{flex:0 0 auto;font-size:13px;padding:10px 12px}
+ .gch-post-job{flex:0 0 auto}
+ .gch-dashboard-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px}
+ .gch-career-tools{grid-column:auto!important}
+ .gch-list-panel h2,.gch-career-tools h2{font-size:19px}
+ .gch-job-list .job h3{font-size:16px}
+ .gch-job-list .job p{font-size:13px}
+ .gch-job-list .job .job-meta span{font-size:11px}
+ .gch-panel-link{font-size:13px}
+ .gch-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .gch-shortcuts a{min-height:82px;grid-template-columns:48px minmax(0,1fr) 18px}
+ .gch-shortcuts a>b{font-size:15px}
+ .gch-shortcuts a>small{font-size:12px}
+ .gch-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 520px) {
+ .gch-wide{width:calc(100% - 22px)}
+ .gch-logo-lockup{flex-basis:190px}
+ .gch-logo-lockup b{font-size:21px}
+ .gch-post-job{font-size:12px;padding:10px}
+ .gch-main-nav a{font-size:12px;padding:9px}
+ .gch-banner{min-height:320px;background-position:65% center}
+ .gch-banner-content{padding:28px 0 18px}
+ .gch-banner h1{font-size:clamp(30px,8vw,38px)}
+ .gch-banner p{font-size:15px;max-width:95%}
+ .gch-searchbar{height:56px}
+ .gch-searchbar input{font-size:12px}
+ .gch-searchbar button{font-size:12px;padding:0 11px}
+ .gch-shortcuts a{min-height:76px;padding:8px;grid-template-columns:38px minmax(0,1fr) 14px}
+ .gch-shortcuts a>span{font-size:23px}
+ .gch-shortcuts a>b{font-size:12px}
+ .gch-shortcuts a>small{font-size:10px}
+ .gch-list-panel h2,.gch-career-tools h2{font-size:16px}
+ .gch-job-list .job{padding:12px}
+ .gch-job-list .job h3{font-size:15px}
+ .gch-job-list .job p{font-size:12px;line-height:1.45}
+ .gch-benefits{grid-template-columns:1fr 1fr;gap:5px}
+ .gch-benefits>div{padding:6px}
+ .gch-benefits strong{font-size:14px}
+ .gch-benefits>a{grid-column:1/-1}
+}
 </style></head>
 <body>
 
