@@ -121,38 +121,42 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
  .gch-banner p{max-width:88%}
 }
 </style><style id="gch-hero-overlap-fix">
-/* Hard two-zone hero: text/search left, portrait right. Never layer portrait over copy. */
-.gch-banner{position:relative;isolation:isolate;overflow:hidden}
-.gch-banner-shade{z-index:0!important}
-.gch-hero-person{z-index:1!important;right:0!important;bottom:0!important;width:42%!important;height:100%!important;max-width:42%!important;object-fit:contain!important;object-position:center bottom!important;mix-blend-mode:normal!important;opacity:1!important;filter:none!important}
-.gch-hero-quote{z-index:3!important;right:1.5%!important;top:14px!important}
-.gch-banner-content{position:relative!important;z-index:2!important;width:58%!important;max-width:58%!important;margin-left:0!important;margin-right:auto!important;padding-right:0!important}
-.gch-banner h1,.gch-banner p{max-width:100%!important}
+/* Final hero geometry: heading stays at the top-left; portrait occupies the lower-right. */
+.gch-banner{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+.gch-banner-shade{position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important}
+.gch-hero-person{position:absolute!important;z-index:1!important;right:1%!important;bottom:0!important;width:37%!important;height:96%!important;max-width:37%!important;object-fit:contain!important;object-position:center bottom!important;mix-blend-mode:normal!important;opacity:1!important;filter:none!important;pointer-events:none!important}
+.gch-hero-quote{position:absolute!important;z-index:4!important;right:1.5%!important;top:16px!important}
+.gch-banner-content{position:relative!important;z-index:3!important;width:min(62%,900px)!important;max-width:62%!important;margin:0 auto 0 max(27px,calc((100% - 1480px)/2))!important;padding:42px 0 22px!important;box-sizing:border-box!important}
+.gch-banner h1{max-width:100%!important}
+.gch-banner p{max-width:100%!important}
 .gch-searchbar{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
 .gch-trending{width:100%!important;max-width:100%!important;flex-wrap:wrap!important}
-@media(min-width:901px){
- .gch-hero-person{width:36%!important;max-width:36%!important;right:4%!important}
- .gch-banner-content{width:62%!important;max-width:62%!important}
-}
 @media(max-width:900px){
- .gch-hero-person{width:42%!important;max-width:42%!important;height:88%!important;right:0!important}
- .gch-banner-content{width:58%!important;max-width:58%!important;margin-left:16px!important}
- .gch-hero-quote{right:1%!important;top:10px!important;font-size:clamp(13px,3vw,20px)!important}
+ .gch-banner{min-height:340px!important}
+ .gch-hero-person{right:0!important;width:40%!important;max-width:40%!important;height:82%!important}
+ .gch-banner-content{width:100%!important;max-width:none!important;margin:0!important;padding:28px 16px 18px!important}
+ .gch-banner h1{width:70%!important;max-width:70%!important;font-size:clamp(29px,5.8vw,42px)!important;line-height:1.06!important}
+ .gch-banner p{width:68%!important;max-width:68%!important;font-size:clamp(13px,2.5vw,17px)!important;line-height:1.25!important}
+ .gch-searchbar{width:66%!important;max-width:66%!important;height:54px!important}
+ .gch-trending{width:67%!important;max-width:67%!important;gap:5px!important}
+ .gch-trending a{padding:6px 9px!important;font-size:11px!important}
+ .gch-hero-quote{right:1%!important;top:10px!important;font-size:clamp(13px,2.7vw,20px)!important}
 }
 @media(max-width:520px){
- .gch-hero-person{width:40%!important;max-width:40%!important;height:76%!important;right:0!important}
- .gch-banner-content{width:58%!important;max-width:58%!important;margin-left:11px!important}
- .gch-banner h1{font-size:clamp(23px,6.3vw,30px)!important;line-height:1.08!important}
- .gch-banner p{font-size:12px!important;line-height:1.25!important}
- .gch-searchbar{height:48px!important}
- .gch-searchbar>span{padding:0 5px!important}
- .gch-searchbar input{min-width:0!important;font-size:9px!important}
- .gch-searchbar button{font-size:9px!important;padding:0 5px!important;white-space:nowrap!important}
- .gch-trending{gap:4px!important}
- .gch-trending b{font-size:10px!important}
+ .gch-banner{min-height:330px!important}
+ .gch-hero-person{right:0!important;width:42%!important;max-width:42%!important;height:66%!important}
+ .gch-banner-content{width:100%!important;max-width:none!important;padding:28px 11px 16px!important}
+ .gch-banner h1{width:74%!important;max-width:74%!important;font-size:clamp(25px,7vw,31px)!important;line-height:1.08!important;letter-spacing:-.5px!important;margin-bottom:10px!important}
+ .gch-banner p{width:70%!important;max-width:70%!important;font-size:12px!important;line-height:1.25!important;margin-bottom:13px!important}
+ .gch-searchbar{width:65%!important;max-width:65%!important;height:49px!important;border-width:3px!important}
+ .gch-searchbar>span{font-size:21px!important;padding:0 5px!important}
+ .gch-searchbar input{min-width:0!important;font-size:9px!important;padding:7px 2px!important}
+ .gch-searchbar button{font-size:9px!important;padding:0 6px!important;white-space:nowrap!important}
+ .gch-trending{width:66%!important;max-width:66%!important;gap:4px!important;margin-top:10px!important}
+ .gch-trending b{font-size:9px!important}
  .gch-trending a{font-size:9px!important;padding:5px 6px!important}
- .gch-hero-quote{font-size:12px!important;top:8px!important}
- .gch-hero-quote span{width:48px!important}
+ .gch-hero-quote{right:1%!important;top:8px!important;font-size:12px!important}
+ .gch-hero-quote span{width:46px!important}
 }
 </style></head>
 <body>
