@@ -104,11 +104,22 @@ button.secondary{background:#eaf1f8;color:var(--navy)}button.danger{background:#
 .gch-banner{isolation:isolate;overflow:hidden}
 .gch-banner-shade{z-index:0;pointer-events:none}
 .gch-banner-content{z-index:2;max-width:none}
-.gch-hero-person{position:absolute;z-index:1;right:8%;bottom:0;height:98%;width:auto;max-width:32%;object-fit:contain;object-position:center bottom;mix-blend-mode:multiply;filter:drop-shadow(0 4px 10px #00133c30);pointer-events:none}
-.gch-hero-quote{position:absolute;z-index:2;right:2.5%;top:26px;color:#fff;font-size:clamp(19px,2.4vw,34px);font-weight:850;font-style:italic;line-height:1.13;text-align:center;text-shadow:0 2px 7px #061c5a;transform:rotate(-3deg);pointer-events:none}
+.gch-hero-person{position:absolute;z-index:1;right:13%;bottom:0;height:100%;width:auto;max-width:36%;object-fit:contain;object-position:center bottom;mix-blend-mode:normal;filter:none;opacity:1;pointer-events:none}
+.gch-hero-quote{position:absolute;z-index:3;right:2.5%;top:26px;color:#fff;font-size:clamp(19px,2.4vw,34px);font-weight:850;font-style:italic;line-height:1.13;text-align:center;text-shadow:0 2px 7px #061c5a;transform:rotate(-3deg);pointer-events:none}
 .gch-hero-quote span{display:block;width:105px;height:12px;margin:8px auto 0;border-bottom:5px solid #ffd32d;border-radius:50%;transform:rotate(-7deg)}
-@media(max-width:900px){.gch-hero-person{right:2%;height:82%;max-width:40%;opacity:.96}.gch-hero-quote{right:2%;top:15px;font-size:clamp(15px,3.3vw,24px)}.gch-banner-shade{background:linear-gradient(90deg,rgba(4,24,76,.97) 0%,rgba(4,35,100,.83) 58%,rgba(4,35,100,.18) 100%)}}
-@media(max-width:520px){.gch-hero-person{right:-2%;height:62%;max-width:43%;opacity:.92}.gch-hero-quote{right:2%;top:13px;font-size:15px}.gch-hero-quote span{width:60px;border-bottom-width:3px;margin-top:4px}.gch-banner h1,.gch-banner p,.gch-searchbar,.gch-trending{position:relative;z-index:3}.gch-banner h1{max-width:88%}.gch-banner p{max-width:88%}}
+@media(max-width:900px){
+ .gch-hero-person{right:8%;height:96%;max-width:43%;opacity:1}
+ .gch-hero-quote{right:2%;top:15px;font-size:clamp(15px,3.3vw,24px)}
+ .gch-banner-shade{background:linear-gradient(90deg,rgba(4,24,76,.94) 0%,rgba(4,35,100,.66) 52%,rgba(4,35,100,.08) 100%)}
+}
+@media(max-width:520px){
+ .gch-hero-person{right:1%;height:86%;max-width:47%;opacity:1}
+ .gch-hero-quote{right:2%;top:13px;font-size:15px}
+ .gch-hero-quote span{width:60px;border-bottom-width:3px;margin-top:4px}
+ .gch-banner h1,.gch-banner p,.gch-searchbar,.gch-trending{position:relative;z-index:3}
+ .gch-banner h1{max-width:88%}
+ .gch-banner p{max-width:88%}
+}
 </style></head>
 <body>
 
