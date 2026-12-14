@@ -45,6 +45,11 @@ ul{padding-left:21px;margin:7px 0}li{margin:4px 0}footer{background:#10264b;colo
 <a class="btn secondary" href="https://www.india.gov.in/my-government/schemes" target="_blank" rel="noopener noreferrer">National Portal of India ↗</a>
 <p class="note">Global Career Hub is an independent information website, not a government department. Applications, final eligibility decisions and benefit approvals are handled only by the responsible government authority.</p>
 </section>
+<section class="panel" id="latest-scheme-updates">
+<h2>Latest verified scheme updates</h2>
+<p class="muted">Only scheme entries with an official government source are shown here. Last checked: <span id="schemes-checked">Checking update date…</span></p>
+<div id="active-schemes"><p class="muted">Loading verified scheme updates…</p></div>
+</section>
 <section class="panel">
 <h2>Browse schemes by category</h2>
 <div class="grid">
@@ -82,6 +87,10 @@ ul{padding-left:21px;margin:7px 0}li{margin:4px 0}footer{background:#10264b;colo
 <p>Scheme information can change when a government department revises eligibility, funding, application windows or implementation rules. Global Career Hub’s scheme updates will show the source link and the date checked. Where an official closing date is published, the listing can be marked <b>Closed</b> after that date; schemes with no stated closing date will not be labelled expired merely because a date is missing.</p>
 <p>Closed or discontinued schemes should be moved to an archive rather than erased, so visitors can distinguish old notices from currently available benefits. Always recheck the official department page before relying on an application deadline.</p>
 </section>
+<section class="panel" id="scheme-archive">
+<h2>Closed / expired scheme notices</h2>
+<div id="archived-schemes"><p class="muted">Loading archive…</p></div>
+</section>
 <section class="panel">
 <h2>Safety: avoid fake scheme websites</h2>
 <ul>
@@ -93,5 +102,33 @@ ul{padding-left:21px;margin:7px 0}li{margin:4px 0}footer{background:#10264b;colo
 </section>
 </main>
 <footer><div class="wrap">© Global Career Hub · Independent scheme information directory · <a href="disclaimer.html">Disclaimer</a> · <a href="privacy-policy.html">Privacy Policy</a></div></footer>
+<script>
+(function(){
+  const dataUrl="data/government-schemes.json";
+  const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const link=(url,label)=>/^https:\/\//i.test(String(url||""))?'<a class="btn secondary" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>':"";
+  function card(s,archived){
+    const scope=s.scope==="state"?"State / UT: "+(s.state||"Not specified"):"Central Government";
+    return '<article class="card"><span class="tag">'+(archived?"Closed / expired": "Verified update")+'</span><h3>'+esc(s.name)+'</h3><p><b>'+esc(scope)+'</b> · '+esc(s.category||"Government scheme")+'</p><p>'+esc(s.summary||"See the official scheme notice for full details.")+'</p>'+(s.eligibility?'<p><b>Eligibility:</b> '+esc(s.eligibility)+'</p>':"")+(s.benefits?'<p><b>Benefits:</b> '+esc(s.benefits)+'</p>':"")+(s.application_end_date?'<p><b>Last date:</b> '+esc(s.application_end_date)+'</p>':"")+'<p class="muted">Official source checked: '+esc(s.verified_on||"Date not supplied")+'</p>'+link(s.application_url,"Official application ↗")+link(s.official_source_url,"Official scheme details ↗")+'</article>';
+  }
+  function isExpired(s,now){
+    if(["closed","discontinued","archived","expired"].includes(String(s.status||"").toLowerCase()))return true;
+    if(!s.application_end_date)return false;
+    const end=new Date(String(s.application_end_date)+"T23:59:59Z");
+    return !Number.isNaN(end.getTime())&&now>end;
+  }
+  fetch(dataUrl,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Scheme update data unavailable");return r.json();}).then(data=>{
+    const items=Array.isArray(data.schemes)?data.schemes:[];
+    const now=new Date(),active=items.filter(s=>!isExpired(s,now)),archived=items.filter(s=>isExpired(s,now));
+    document.getElementById("schemes-checked").textContent=data.last_checked||"Not yet recorded";
+    document.getElementById("active-schemes").innerHTML=active.length?'<div class="grid">'+active.map(s=>card(s,false)).join("")+'</div>':'<p class="note">Abhi koi naya scheme update official source se verify hokar add nahi hua hai. Complete current Central aur State/UT directory ke liye upar official myScheme portal kholen.</p>';
+    document.getElementById("archived-schemes").innerHTML=archived.length?'<div class="grid">'+archived.map(s=>card(s,true)).join("")+'</div>':'<p class="muted">No closed or expired scheme notices in the archive yet.</p>';
+  }).catch(()=>{
+    document.getElementById("schemes-checked").textContent="Not available";
+    document.getElementById("active-schemes").innerHTML='<p class="note">Live scheme updates are temporarily unavailable. Please use the official myScheme directory above.</p>';
+    document.getElementById("archived-schemes").innerHTML='<p class="muted">Archive data could not be loaded.</p>';
+  });
+})();
+</script>
 </body>
 </html>
