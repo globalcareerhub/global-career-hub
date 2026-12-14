@@ -47,7 +47,7 @@ ul{padding-left:21px;margin:7px 0}li{margin:4px 0}footer{background:#10264b;colo
 </section>
 <section class="panel" id="latest-scheme-updates">
 <h2>Latest verified scheme updates</h2>
-<p class="muted">Only scheme entries with an official government source are shown here. Last checked: <span id="schemes-checked">Checking update date…</span></p>
+<p class="muted">Official-source scheme information. A listing does not mean applications are currently open. Confirm current intake, eligibility and deadlines with the responsible department. Last checked: <span id="schemes-checked">Checking update date…</span></p>
 <div id="active-schemes"><p class="muted">Loading verified scheme updates…</p></div>
 </section>
 <section class="panel">
@@ -109,7 +109,7 @@ ul{padding-left:21px;margin:7px 0}li{margin:4px 0}footer{background:#10264b;colo
   const link=(url,label)=>/^https:\/\//i.test(String(url||""))?'<a class="btn secondary" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>':"";
   function card(s,archived){
     const scope=s.scope==="state"?"State / UT: "+(s.state||"Not specified"):"Central Government";
-    return '<article class="card"><span class="tag">'+(archived?"Closed / expired": "Verified update")+'</span><h3>'+esc(s.name)+'</h3><p><b>'+esc(scope)+'</b> · '+esc(s.category||"Government scheme")+'</p><p>'+esc(s.summary||"See the official scheme notice for full details.")+'</p>'+(s.eligibility?'<p><b>Eligibility:</b> '+esc(s.eligibility)+'</p>':"")+(s.benefits?'<p><b>Benefits:</b> '+esc(s.benefits)+'</p>':"")+(s.application_end_date?'<p><b>Last date:</b> '+esc(s.application_end_date)+'</p>':"")+'<p class="muted">Official source checked: '+esc(s.verified_on||"Date not supplied")+'</p>'+link(s.application_url,"Official application ↗")+link(s.official_source_url,"Official scheme details ↗")+'</article>';
+    return '<article class="card"><span class="tag">'+(archived?"Closed / expired": "Official source checked")+'</span><h3>'+esc(s.name)+'</h3><p><b>'+esc(scope)+'</b> · '+esc(s.category||"Government scheme")+'</p><p>'+esc(s.summary||"See the official scheme notice for full details.")+'</p>'+(s.eligibility?'<p><b>Eligibility:</b> '+esc(s.eligibility)+'</p>':"")+(s.benefits?'<p><b>Benefits:</b> '+esc(s.benefits)+'</p>':"")+(s.application_end_date?'<p><b>Last date:</b> '+esc(s.application_end_date)+'</p>':"")+'<p class="muted">Official source checked: '+esc(s.verified_on||"Date not supplied")+'</p>'+link(s.application_url,"Official application ↗")+link(s.official_source_url,"Official scheme details ↗")+link(s.source_evidence_url,"Government announcement ↗")+'</article>';
   }
   function isExpired(s,now){
     if(["closed","discontinued","archived","expired"].includes(String(s.status||"").toLowerCase()))return true;
@@ -121,7 +121,7 @@ ul{padding-left:21px;margin:7px 0}li{margin:4px 0}footer{background:#10264b;colo
     const items=Array.isArray(data.schemes)?data.schemes:[];
     const now=new Date(),active=items.filter(s=>!isExpired(s,now)),archived=items.filter(s=>isExpired(s,now));
     document.getElementById("schemes-checked").textContent=data.last_checked||"Not yet recorded";
-    document.getElementById("active-schemes").innerHTML=active.length?'<div class="grid">'+active.map(s=>card(s,false)).join("")+'</div>':'<p class="note">Abhi koi naya scheme update official source se verify hokar add nahi hua hai. Complete current Central aur State/UT directory ke liye upar official myScheme portal kholen.</p>';
+    document.getElementById("active-schemes").innerHTML=active.length?'<div class="grid">'+active.map(s=>card(s,false)).join("")+'</div>':'<p class="note">No individually verified scheme records are available at the moment. Use the official myScheme portal above for the full Central and State/UT directory.</p>';
     document.getElementById("archived-schemes").innerHTML=archived.length?'<div class="grid">'+archived.map(s=>card(s,true)).join("")+'</div>':'<p class="muted">No closed or expired scheme notices in the archive yet.</p>';
   }).catch(()=>{
     document.getElementById("schemes-checked").textContent="Not available";
