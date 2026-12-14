@@ -105,6 +105,48 @@
       "verified_on": "2026-12-14",
       "official_source_url": "https://pmjay.gov.in/",
       "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349453&lang=2&reg=48"
+    },
+    {
+      "id": "up-kanya-sumangala",
+      "name": "Mukhyamantri Kanya Sumangala Yojana",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "category": "Women & Child Development · Education",
+      "summary": "Uttar Pradesh scheme supporting the health and education of the girl child through staged financial assistance from birth through later education milestones.",
+      "eligibility": "Official district scheme page states eligible girls from families with annual income below ₹3 lakh. Check the current state portal for full conditions and documents.",
+      "benefits": "The district government page describes staged assistance totalling up to ₹25,000. Confirm current rules on the official portal.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://mksy.up.gov.in/women_welfare/citizen/guest_login.php",
+      "source_evidence_url": "https://saharanpur.nic.in/scheme/mukhyamantri-kanya-sumangala-scheme/"
+    },
+    {
+      "id": "bihar-kanya-utthan-institutional",
+      "name": "Mukhyamantri Kanya Utthan Yojana – Institutional Delivery",
+      "scope": "state",
+      "state": "Bihar",
+      "category": "Women & Child Development · Social Welfare",
+      "summary": "Bihar scheme component providing financial assistance connected with institutional delivery of a girl child. The State DBT portal lists this as a registered State scheme.",
+      "eligibility": "Refer to Bihar Social Welfare Department and the official DBT scheme record for current beneficiary conditions.",
+      "benefits": "Financial assistance under the institutional-delivery component; amount and current process must be confirmed in the official scheme guidelines.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://dbt.bihar.gov.in/wp/SchemeList.aspx",
+      "source_evidence_url": "https://negd.gov.in/isl/Directory/statedata/985"
+    },
+    {
+      "id": "bihar-kanya-utthan-immunization",
+      "name": "Mukhyamantri Kanya Utthan Yojana – Complete Immunization",
+      "scope": "state",
+      "state": "Bihar",
+      "category": "Women & Child Development · Health",
+      "summary": "Bihar scheme component linked to complete immunization of eligible girl children aged 1–2 years. The State DBT portal lists the component as a registered State scheme.",
+      "eligibility": "Refer to Bihar Social Welfare Department and the official DBT scheme record for current beneficiary conditions.",
+      "benefits": "Financial assistance under the immunization component; amount and current process must be confirmed in official guidelines.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://dbt.bihar.gov.in/wp/SchemeList.aspx",
+      "source_evidence_url": "https://negd.gov.in/isl/Directory/statedata/985"
     }
   ]
 }
