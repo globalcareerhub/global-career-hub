@@ -1,6 +1,6 @@
 {
   "last_checked": "2026-12-14",
-  "source_note": "Initial Central Government scheme information set. Scheme existence and recent ministry reporting were checked against official PIB releases dated 11 December 2026. Application windows, current intake and individual eligibility must be confirmed on the responsible department portal; no open application is claimed here.",
+  "source_note": "Curated starter directory checked against official Government of India portals and PIB releases. Information-only records: current application windows and individual eligibility are not asserted unless the responsible authority confirms them. The official myScheme portal remains the live master directory for all Central and State/UT schemes.",
   "schemes": [
     {
       "id": "smile",
@@ -53,6 +53,58 @@
       "verified_on": "2026-12-14",
       "official_source_url": "https://nmba.dosje.gov.in/",
       "source_evidence_url": "https://www.pib.gov.in/AllRelease.aspx?MenuId=287&PMO=1&lang=1&reg=6"
+    },
+    {
+      "id": "pm-rahat",
+      "name": "PM RAHAT Scheme",
+      "scope": "central",
+      "category": "Health · Emergency treatment",
+      "summary": "Government initiative approved to provide cashless treatment of up to ₹1.5 lakh for road-accident victims, as described in the Prime Minister's Office release. Check the responsible health authority for implementation and current access instructions.",
+      "eligibility": "Road-accident victim coverage and operational conditions must be confirmed through the official scheme/health authority.",
+      "benefits": "Cashless treatment up to ₹1.5 lakh, according to the official announcement.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://mohfw.gov.in/",
+      "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227542&lang=1&reg=1"
+    },
+    {
+      "id": "pm-ajay",
+      "name": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "scope": "central",
+      "category": "Social welfare · Education · Livelihood",
+      "summary": "A Centrally Sponsored scheme supporting socio-economic and educational empowerment of Scheduled Caste communities through Adarsh Gram, grant-in-aid and hostel components. Refer to current ministry guidelines for component-specific application and beneficiary selection.",
+      "eligibility": "Component-specific rules apply. PIB describes income and village criteria for relevant components; verify the current guidelines before applying.",
+      "benefits": "Village infrastructure, livelihood and education-related support through the scheme's components.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://socialjustice.gov.in/schemes",
+      "source_evidence_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2324472&lang=2&reg=48"
+    },
+    {
+      "id": "vibrant-villages",
+      "name": "Vibrant Villages Programme (VVP-I & VVP-II)",
+      "scope": "central",
+      "category": "Rural development · Border areas",
+      "summary": "A Ministry of Home Affairs programme for comprehensive development of selected villages along India's international land borders. Coverage is limited to identified villages and blocks; it is not a general individual cash-benefit application.",
+      "eligibility": "Area-based programme for selected border villages and blocks. Check the MHA release for covered States/UTs and locations.",
+      "benefits": "Convergent development of connectivity, essential services and livelihood opportunities in identified border villages.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://www.mha.gov.in/",
+      "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298329&lang=1&reg=48"
+    },
+    {
+      "id": "ayushman-pmjay",
+      "name": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+      "scope": "central",
+      "category": "Health · Health insurance",
+      "summary": "A publicly funded health assurance scheme providing cashless and paperless hospital care to eligible beneficiaries. PIB reported in December 2026 that all 36 States and UTs were implementing the scheme; check the official portal for beneficiary eligibility and hospital details.",
+      "eligibility": "Eligibility is determined under official beneficiary criteria. Senior citizens aged 70 years and above are included under the announced expansion; verify enrolment and card process on the official portal.",
+      "benefits": "Cashless and paperless hospital treatment for eligible beneficiaries through empanelled hospitals.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://pmjay.gov.in/",
+      "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349453&lang=2&reg=48"
     }
   ]
 }
