@@ -1,4 +1,58 @@
 {
-  "last_checked": null,
-  "schemes": []
+  "last_checked": "2026-12-14",
+  "source_note": "Initial Central Government scheme information set. Scheme existence and recent ministry reporting were checked against official PIB releases dated 11 December 2026. Application windows, current intake and individual eligibility must be confirmed on the responsible department portal; no open application is claimed here.",
+  "schemes": [
+    {
+      "id": "smile",
+      "name": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE)",
+      "scope": "central",
+      "category": "Social welfare · Livelihood",
+      "summary": "A Ministry of Social Justice and Empowerment scheme covering support for marginalized individuals, including initiatives connected with rehabilitation and livelihood. Check the ministry page for the applicable component and current process.",
+      "eligibility": "Varies by component; confirm the applicable beneficiary group and rules with the ministry.",
+      "benefits": "Support and services under the relevant SMILE components; exact assistance depends on the component.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://socialjustice.gov.in/schemes",
+      "source_evidence_url": "https://www.pib.gov.in/AllRelease.aspx?MenuId=287&PMO=1&lang=1&reg=6"
+    },
+    {
+      "id": "shreshta",
+      "name": "Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA)",
+      "scope": "central",
+      "category": "Education · Residential schooling",
+      "summary": "A Central Government scheme reported by the Department of Social Justice and Empowerment for residential education of eligible students in targeted areas. Refer to the official ministry notice for current selection and admission details.",
+      "eligibility": "Specific eligibility and selection rules must be checked in the current official notice.",
+      "benefits": "Residential education support through the scheme, subject to official selection rules.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://socialjustice.gov.in/schemes",
+      "source_evidence_url": "https://www.pib.gov.in/AllRelease.aspx?MenuId=287&PMO=1&lang=1&reg=6"
+    },
+    {
+      "id": "namaste",
+      "name": "National Action for Mechanised Sanitation Ecosystem (NAMASTE)",
+      "scope": "central",
+      "category": "Worker welfare · Health & safety",
+      "summary": "A Central Government initiative focused on a mechanised sanitation ecosystem and safety, healthcare protection and social security for sanitation workers. Check the official portal for beneficiary and implementation details.",
+      "eligibility": "Beneficiary criteria and coverage depend on official programme guidelines.",
+      "benefits": "Programme support focused on safer sanitation work and worker welfare, as described by the responsible department.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://namaste.dosje.gov.in/",
+      "source_evidence_url": "https://www.pib.gov.in/AllRelease.aspx?MenuId=287&PMO=1&lang=1&reg=6"
+    },
+    {
+      "id": "nmba",
+      "name": "Nasha Mukt Bharat Abhiyaan (NMBA)",
+      "scope": "central",
+      "category": "Health · Awareness & prevention",
+      "summary": "A national campaign of the Ministry of Social Justice and Empowerment focused on awareness and action towards a drug-free India. It is a campaign; do not treat it as a cash-benefit application scheme.",
+      "eligibility": "Public awareness and participation activities; see the official campaign portal for current initiatives.",
+      "benefits": "Awareness, prevention and community participation resources.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://nmba.dosje.gov.in/",
+      "source_evidence_url": "https://www.pib.gov.in/AllRelease.aspx?MenuId=287&PMO=1&lang=1&reg=6"
+    }
+  ]
 }
