@@ -1,6 +1,6 @@
 {
   "last_checked": "2026-12-14",
-  "source_note": "Curated starter directory checked against official Government of India portals and PIB releases. Information-only records: current application windows and individual eligibility are not asserted unless the responsible authority confirms them. The official myScheme portal remains the live master directory for all Central and State/UT schemes.",
+  "source_note": "Curated information-only starter directory checked against official government portals and government documents. Current application windows, eligibility and benefit rates must be reconfirmed with the responsible department. The official myScheme portal remains the live master directory for all Central and State/UT schemes.",
   "schemes": [
     {
       "id": "smile",
@@ -147,6 +147,62 @@
       "verified_on": "2026-12-14",
       "official_source_url": "https://dbt.bihar.gov.in/wp/SchemeList.aspx",
       "source_evidence_url": "https://negd.gov.in/isl/Directory/statedata/985"
+    },
+    {
+      "id": "mh-mahila-shetkari",
+      "name": "Maharashtra Women Farmer Recognition and Certificate",
+      "scope": "state",
+      "state": "Maharashtra",
+      "category": "Agriculture · Women farmers",
+      "summary": "Maharashtra's Women Farmer Empowerment Act provides official recognition and a woman-farmer certificate for women engaged in farming and allied activities. The certificate can support access to relevant credit, insurance, training and agriculture programmes; it does not automatically grant every scheme benefit.",
+      "eligibility": "The state portal describes women aged 18 or above who have engaged in farming or allied work in Maharashtra for at least one season. Land ownership is not required; confirm the current process on the official portal.",
+      "benefits": "Official woman-farmer identity/certificate and improved access to relevant agriculture support, subject to each programme's rules.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://mahakrushi.maharashtra.gov.in/mahila-shetkari-service/",
+      "source_evidence_url": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/Stateact/2026acts/2026.46.pdf#page=1"
+    },
+    {
+      "id": "mp-ladli-behna",
+      "name": "Mukhyamantri Ladli Behna Yojana",
+      "scope": "state",
+      "state": "Madhya Pradesh",
+      "category": "Women & Child Development · Financial assistance",
+      "summary": "Madhya Pradesh scheme intended to improve women's economic self-reliance, health and nutrition, with monthly financial assistance for eligible women.",
+      "eligibility": "The official portal lists Madhya Pradesh residence, married status (including widowed, divorced and abandoned women), age limits and exclusions. Check the current official rules before applying.",
+      "benefits": "The current official portal describes ₹1,500 per month for eligible applicants, paid to the applicant's own Aadhaar-linked DBT-enabled bank account, subject to eligibility.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://cmladlibahna.mp.gov.in/",
+      "source_evidence_url": "https://cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=964"
+    },
+    {
+      "id": "rj-palanhar",
+      "name": "Palanhar Yojana",
+      "scope": "state",
+      "state": "Rajasthan",
+      "category": "Child welfare · Social justice",
+      "summary": "Rajasthan scheme supporting the care, upbringing and education of eligible children within a family setting through a Palanhar caregiver.",
+      "eligibility": "Applies to specified categories of children requiring care and protection. Categories, documents and current conditions must be checked with the Social Justice and Empowerment Department.",
+      "benefits": "The department's guideline describes monthly assistance by age group and an additional annual grant for eligible categories; confirm current rates and rules on the department portal.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://sje.rajasthan.gov.in/default.aspx/misc/ICPS/ICPS/Default.aspx?PageID=349",
+      "source_evidence_url": "https://sje.rajasthan.gov.in/Misc/GuidlineofPalanharScheme.pdf#page=1"
+    },
+    {
+      "id": "wb-lakshmir-bhandar",
+      "name": "Lakshmir Bhandar Prakalpa",
+      "scope": "state",
+      "state": "West Bengal",
+      "category": "Women & Child Development · Financial assistance",
+      "summary": "West Bengal scheme providing monthly financial assistance to eligible women residents, administered by the Women & Child Development and Social Welfare Department.",
+      "eligibility": "The published government guideline describes women aged 25–60 and other conditions, including household and employment-related criteria. Verify the latest eligibility and rates with the department before applying.",
+      "benefits": "Monthly direct-bank-transfer assistance; amounts and eligibility must be confirmed against the latest government notification.",
+      "status": "information",
+      "verified_on": "2026-12-14",
+      "official_source_url": "https://socialsecurity.wb.gov.in/lokkhiBhandar/",
+      "source_evidence_url": "https://socialsecurity.wb.gov.in/lokkhiBhandar/storage/app/public_doc/Guidelines%20of%20Lakshmir%20Bhandar%2030.07.2021.pdf#page=1"
     }
   ]
 }
