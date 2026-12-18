@@ -1,7 +1,22 @@
 {
-  "last_checked": "2026-12-14",
-  "source_note": "Curated information-only starter directory checked against official government portals and government documents. Current application windows, eligibility and benefit rates must be reconfirmed with the responsible department. The official myScheme portal remains the live master directory for all Central and State/UT schemes.",
+  "last_checked": "2026-12-18",
+  "source_note": "Curated information-only directory. CM KAMAL Yojana entry updated 2026-12-18 using the scheme portal, the 13 Dec 2026 Government Order copy and current reporting on the 17 Dec cabinet amendment. Transgender application details remain pending official clarification. Always confirm current eligibility and process on the official portal.",
   "schemes": [
+    {
+      "id": "up-cm-kamal",
+      "name": "Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM KAMAL Yojana)",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "category": "Women & Child Welfare · Skill Development · Self-Employment",
+      "summary": "Uttar Pradesh scheme for financial self-reliance and entrepreneurship. The Government Order provides a total grant of ₹20,000 in two instalments: ₹10,000 after application, digital eligibility verification and district committee approval; a further ₹10,000 after the beneficiary selects an economic activity and completes the related training. An optional, interest-free and guarantee-free loan is available in stages: up to ₹5 lakh to start a trained business, then up to ₹10 lakh for expansion after repayment of the first-stage loan. Loan is optional, not a grant. Applications for women began on 15 December 2026. A 17 December 2026 cabinet decision approved including eligible transgender applicants; separate application rules and start date for them were not yet published as of 18 December 2026.",
+      "eligibility": "For the currently published women application route: Uttar Pradesh resident whose name is on the state electoral roll (Form-6 reference can be used pending EPIC update); age 18–60 on 1 January 2027; only one woman per family; Aadhaar-seeded DBT-enabled bank account in applicant's name. Exclusions include income-tax payers (applicant or spouse), families with a government employee, and specified elected representatives. Transgender inclusion was approved by the cabinet on 17 December 2026, but detailed eligibility and registration instructions were still awaited; check the official portal before applying.",
+      "benefits": "₹10,000 first grant instalment after verification and district approval, plus ₹10,000 after selection of an activity and completion of related training. Optional interest-free, guarantee-free loan: up to ₹5 lakh in stage one and up to ₹10 lakh for business expansion after repayment of the first-stage loan.",
+      "status": "information",
+      "verified_on": "2026-12-18",
+      "application_url": "https://cmkamal.up.gov.in/",
+      "official_source_url": "https://cmkamal.up.gov.in/",
+      "source_evidence_url": "https://studyfordreams.in/wp-content/uploads/2026/12/UP_CM_Kamal_Yojana_2026_Shasanadesh_GO-1.pdf"
+    },
     {
       "id": "smile",
       "name": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE)",
