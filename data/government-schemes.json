@@ -203,6 +203,19 @@
       "verified_on": "2026-12-14",
       "official_source_url": "https://socialsecurity.wb.gov.in/lokkhiBhandar/",
       "source_evidence_url": "https://socialsecurity.wb.gov.in/lokkhiBhandar/storage/app/public_doc/Guidelines%20of%20Lakshmir%20Bhandar%2030.07.2021.pdf#page=1"
+    },
+    {
+      "id": "pm-samajik-sahayata",
+      "name": "Pradhan Mantri Samajik Sahayata Yojana",
+      "scope": "central",
+      "category": "Social Security · Pensions",
+      "summary": "Continuation and renaming of the National Social Assistance Programme for 2026–27 to 2030–31. It provides social assistance to eligible elderly persons, widows, persons with disabilities and bereaved families through State and Union Territory welfare departments. Revised operational guidelines were still to be issued in the official update checked on 18 December 2026.",
+      "eligibility": "The programme is for eligible Below Poverty Line households, with component-specific conditions. For the disability pension, the approved benchmark disability threshold is 40% and the minimum age criterion is removed, subject to disability certification. Confirm the current application process with the relevant State or UT welfare department.",
+      "benefits": "Under the revised disability pension, central assistance is ₹375 per month for beneficiaries below 80 years and ₹625 per month for beneficiaries aged 80 years and above. The old-age and widow pension components and family benefit component continue in their existing form; State and UT top-ups may differ.",
+      "status": "information",
+      "verified_on": "2026-12-18",
+      "official_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323266&lang=1&reg=3",
+      "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323266&lang=1&reg=3"
     }
   ]
 }
