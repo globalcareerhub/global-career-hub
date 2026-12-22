@@ -231,6 +231,20 @@
       "verified_on": "2026-12-22",
       "official_source_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2323266&lang=2&reg=48",
       "source_evidence_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160529&id=160529&lang=1&reg=6"
+    },
+    {
+      "id": "pm-vishwakarma",
+      "name": "PM Vishwakarma Scheme",
+      "scope": "central",
+      "category": "MSME · Traditional artisans · Skill development · Credit support",
+      "summary": "A Central Sector Scheme of the Ministry of Micro, Small and Medium Enterprises providing recognition and end-to-end support to traditional artisans and craftspeople working with hands and tools in 18 notified trades across India.",
+      "eligibility": "Indian citizens aged 18 years or more engaged in one of the 18 notified traditional trades on the date of registration. The scheme FAQ states that only one member per family may apply and government employees and their family members are excluded; additional conditions and verification apply. Confirm the full current rules in the official guidelines.",
+      "benefits": "PM Vishwakarma certificate and ID card; basic and advanced skill training; training stipend and transport support; toolkit incentive up to ₹15,000; collateral-free enterprise loans up to ₹3 lakh in two tranches at a concessional 5% interest rate; digital transaction incentives and marketing support, subject to scheme milestones and approval.",
+      "status": "information",
+      "verified_on": "2026-12-22",
+      "application_url": "https://pmvishwakarma.gov.in/",
+      "official_source_url": "https://www.ideas.msme.gov.in/Ministry-of-MSME/skills%2Cloan%2Ccredit_guarantee%2CPM-atmnirbhar-Economic-Package%2Celigibility_criteria%2Cguidelines_Schemes/query_questions_FAQs.htm",
+      "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352409&lang=2&reg=48"
     }
   ]
 }
