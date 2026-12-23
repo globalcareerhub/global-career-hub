@@ -65,7 +65,7 @@ test('free tools: CV check, letter, local tracker, photo, image editor and QR', 
   await page.locator('#applyImage').click();
   await page.locator('#qrText').fill('https://example.com');
   await page.locator('#makeQr').click();
-  await expect(page.locator('#qrCanvas canvas')).toBeVisible({ timeout: 15000 });
+  await expect(page.locator('#qrCanvas img')).toBeVisible({ timeout: 15000 });
   await expect(page.getByRole('button', { name: 'Download QR PNG' })).toBeVisible();
 });
 
