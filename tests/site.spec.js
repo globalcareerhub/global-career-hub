@@ -65,7 +65,7 @@ test('free tools: CV check, letter, local tracker, photo, image editor and QR', 
   await page.locator('#applyImage').click();
   await page.locator('#qrText').fill('https://example.com');
   await page.locator('#makeQr').click();
-  await expect(page.locator('#qrCanvas canvas, #qrCanvas img')).toHaveCount(1, { timeout: 15000 });
+  await expect(page.locator('#qrCanvas canvas')).toBeVisible({ timeout: 15000 });
   await expect(page.getByRole('button', { name: 'Download QR PNG' })).toBeVisible();
 });
 
@@ -87,7 +87,7 @@ test('PDF merge and split create downloadable files', async ({ page }) => {
   await page.locator('#splitPdf').click();
   const splitFile = await split;
   expect(splitFile.suggestedFilename()).toBe('page-1.pdf');
-  await expect(page.locator('#pdfStatus')).toContainText('Split pages downloaded');
+  await expect(page.locator('#pdfStatus')).toContainText('Split pages downloaded');\n  await page.locator('#imageFiles').setInputFiles({ name: 'tiny.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jz9sAAAAASUVORK5CYII=', 'base64') });\n  const imagePdf = page.waitForEvent('download');\n  await page.locator('#imagesPdf').click();\n  const imagePdfFile = await imagePdf;\n  expect(imagePdfFile.suggestedFilename()).toBe('images-to-pdf.pdf');\n  await expect(page.locator('#pdfStatus')).toContainText('Image PDF downloaded');
 });
 
 test('new pages remain usable on a narrow mobile viewport', async ({ page }) => {
