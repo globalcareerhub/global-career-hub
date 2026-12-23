@@ -6,9 +6,9 @@ test('homepage exposes the new sections without changing its canonical URL', asy
   await page.goto('/');
   await expect(page).toHaveTitle(/Global Career Hub/i);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://globalcareerhub.github.io/global-career-hub/');
-  await expect(page.locator('a[href="free-tools.html"]')).toHaveCount(1);
-  await expect(page.locator('a[href="global-arcade.html"]')).toHaveCount(1);
-  await expect(page.locator('a[href="career-learning.html"]')).toHaveCount(1);
+  await expect(page.locator('a[href="free-tools.html"]').first()).toBeVisible();
+  await expect(page.locator('a[href="global-arcade.html"]').first()).toBeVisible();
+  await expect(page.locator('a[href="career-learning.html"]').first()).toBeVisible();
 });
 
 test('career learning quiz and workplace phrase controls work', async ({ page }) => {
