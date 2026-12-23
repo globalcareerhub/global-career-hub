@@ -87,7 +87,14 @@ test('PDF merge and split create downloadable files', async ({ page }) => {
   await page.locator('#splitPdf').click();
   const splitFile = await split;
   expect(splitFile.suggestedFilename()).toBe('page-1.pdf');
-  await expect(page.locator('#pdfStatus')).toContainText('Split pages downloaded');\n  await page.locator('#imageFiles').setInputFiles({ name: 'tiny.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jz9sAAAAASUVORK5CYII=', 'base64') });\n  const imagePdf = page.waitForEvent('download');\n  await page.locator('#imagesPdf').click();\n  const imagePdfFile = await imagePdf;\n  expect(imagePdfFile.suggestedFilename()).toBe('images-to-pdf.pdf');\n  await expect(page.locator('#pdfStatus')).toContainText('Image PDF downloaded');
+  await expect(page.locator('#pdfStatus')).toContainText('Split pages downloaded');
+  const imageBuffer = await page.evaluate(async () => { const c = document.createElement('canvas'); c.width = 2; c.height = 2; const ctx = c.getContext('2d'); ctx.fillStyle = '#336699'; ctx.fillRect(0, 0, 2, 2); return await (await fetch(c.toDataURL('image/png'))).arrayBuffer(); });
+  await page.locator('#imageFiles').setInputFiles({ name: 'tiny.png', mimeType: 'image/png', buffer: Buffer.from(imageBuffer) });
+  const imagePdf = page.waitForEvent('download');
+  await page.locator('#imagesPdf').click();
+  const imagePdfFile = await imagePdf;
+  expect(imagePdfFile.suggestedFilename()).toBe('images-to-pdf.pdf');
+  await expect(page.locator('#pdfStatus')).toContainText('Image PDF downloaded');
 });
 
 test('new pages remain usable on a narrow mobile viewport', async ({ page }) => {
