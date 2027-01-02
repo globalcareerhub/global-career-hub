@@ -245,6 +245,48 @@
       "application_url": "https://pmvishwakarma.gov.in/",
       "official_source_url": "https://www.ideas.msme.gov.in/Ministry-of-MSME/skills%2Cloan%2Ccredit_guarantee%2CPM-atmnirbhar-Economic-Package%2Celigibility_criteria%2Cguidelines_Schemes/query_questions_FAQs.htm",
       "source_evidence_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352409&lang=2&reg=48"
+    },
+    {
+      "id": "mse-gift",
+      "name": "MSE Green Investment and Financing for Transformation (MSE-GIFT) Scheme",
+      "scope": "central",
+      "category": "MSME · Green investment · Clean technology",
+      "summary": "A Ministry of MSME sub-scheme under the RAMP programme that supports eligible Udyam-registered micro and small enterprises adopting green technologies and sustainable practices. The official scheme page describes 2% per annum interest subvention on term loans up to ₹2 crore and a risk-sharing facility with 75% guarantee coverage for eligible loans through participating lending institutions. This describes scheme support, not a guarantee of loan approval or an open application window.",
+      "eligibility": "Udyam-registered MSMEs are eligible under the scheme, subject to component-specific conditions and participating lending-institution requirements. Confirm current rules with the Ministry's official scheme page and participating institution.",
+      "benefits": "Interest subvention of 2% per annum up to a term-loan limit of ₹2 crore, plus risk-sharing support with 75% guarantee coverage for eligible loans under the scheme components.",
+      "status": "information",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://ramp.msme.gov.in/ramp/RAMP-initiative/mse-gift/gift-interest-subvention",
+      "source_evidence_url": "https://ramp.msme.gov.in/ramp/pdf-documents/scheme-guidelines/MSE-GIFT-Circular.pdf"
+    },
+    {
+      "id": "mse-spice",
+      "name": "MSE Scheme for Promotion and Investment in Circular Economy (MSE-SPICE)",
+      "scope": "central",
+      "category": "MSME · Circular economy · Waste management",
+      "summary": "A Ministry of MSME sub-scheme under the RAMP programme supporting eligible micro and small enterprises in adopting circular-economy practices. The official scheme page describes a credit-linked capital subsidy of 25% of eligible plant and machinery investment, capped at ₹12.5 lakh, for projects costing up to ₹2 crore, along with awareness and information activities. This does not mean every project is automatically approved or that an application window is currently open.",
+      "eligibility": "Udyam-registered micro and small enterprises may use the scheme for brownfield projects, subject to the current official guidelines and approval process.",
+      "benefits": "Credit-linked capital subsidy of 25% for eligible plant and machinery, capped at ₹12.5 lakh for projects up to ₹2 crore, plus awareness-generation and information support.",
+      "status": "information",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://ramp.msme.gov.in/ramp/RAMP-initiative/mse-spice/mse-spice",
+      "source_evidence_url": "https://ramp.msme.gov.in/ramp/"
+    },
+    {
+      "id": "pm-viksit-bharat-rozgar",
+      "name": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+      "scope": "central",
+      "category": "Employment · Formal workforce · Social security",
+      "summary": "A Central Government employment-linked incentive scheme implemented by EPFO under the Ministry of Labour and Employment. It supports eligible first-time employees entering EPFO-covered formal employment and employers creating additional jobs. Benefits depend on EPFO records, establishment compliance, employee authentication and the scheme guidelines; this is not a general cash grant for every job seeker.",
+      "eligibility": "For Part A, eligible first-time employees must join an EPFO-covered establishment during the scheme registration period, meet the prior EPF membership conditions, have gross monthly wages up to ₹1,00,000, and complete the prescribed UAN face authentication and service requirements. Part B applies to eligible employers generating and sustaining additional employment, subject to baseline and compliance conditions. Confirm current criteria in the official scheme guidelines.",
+      "benefits": "Part A provides an incentive equivalent to one month's EPF wage, up to ₹15,000, in two instalments subject to eligibility and service conditions. Part B provides employer incentives for qualifying additional employment, with duration and amounts governed by the official scheme guidelines.",
+      "status": "information",
+      "verified_on": "2027-01-02",
+      "application_url": "https://pmvbry.epfindia.gov.in/",
+      "application_start_date": "2025-08-01",
+      "application_end_date": "2027-07-31",
+      "official_source_url": "https://pmvbry.epfindia.gov.in/pmvbry-scheme/",
+      "source_evidence_url": "https://web.umang.gov.in/landing/scheme/detail/pmvbry"
     }
   ]
 }
