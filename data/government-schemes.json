@@ -271,6 +271,22 @@
       "verified_on": "2026-12-29",
       "official_source_url": "https://ramp.msme.gov.in/ramp/RAMP-initiative/mse-spice/mse-spice",
       "source_evidence_url": "https://ramp.msme.gov.in/ramp/"
+    },
+    {
+      "id": "pm-viksit-bharat-rozgar",
+      "name": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+      "scope": "central",
+      "category": "Employment · Formal workforce · Social security",
+      "summary": "A Central Government employment-linked incentive scheme implemented by EPFO under the Ministry of Labour and Employment. It supports eligible first-time employees entering EPFO-covered formal employment and employers creating additional jobs. Benefits depend on EPFO records, establishment compliance, employee authentication and the scheme guidelines; this is not a general cash grant for every job seeker.",
+      "eligibility": "For Part A, eligible first-time employees must join an EPFO-covered establishment during the scheme registration period, meet the prior EPF membership conditions, have gross monthly wages up to ₹1,00,000, and complete the prescribed UAN face authentication and service requirements. Part B applies to eligible employers generating and sustaining additional employment, subject to baseline and compliance conditions. Confirm current criteria in the official scheme guidelines.",
+      "benefits": "Part A provides an incentive equivalent to one month's EPF wage, up to ₹15,000, in two instalments subject to eligibility and service conditions. Part B provides employer incentives for qualifying additional employment, with duration and amounts governed by the official scheme guidelines.",
+      "status": "information",
+      "verified_on": "2027-01-02",
+      "application_url": "https://pmvbry.epfindia.gov.in/",
+      "application_start_date": "2025-08-01",
+      "application_end_date": "2027-07-31",
+      "official_source_url": "https://pmvbry.epfindia.gov.in/pmvbry-scheme/",
+      "source_evidence_url": "https://web.umang.gov.in/landing/scheme/detail/pmvbry"
     }
   ]
 }
